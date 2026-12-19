@@ -19,22 +19,38 @@
 
 <img src="./public/svg/Stack.svg" width="100%" alt="Stack"/>
 
-<br/><br/>
+</div>
 
-<a href="https://github.com/SEU_USUARIO">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" height="32" style="border-radius: 20px;"/>
+<div align="center">
+
+<a href="https://github.com/yunscx">
+  <img src="./public/svg/buttons/github.svg" alt="GitHub"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://linkedin.com/in/SEU_USUARIO">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" height="32"/>
+  <img src="./public/svg/buttons/linkedin.svg" alt="LinkedIn"/>
 </a>
-&nbsp;
-<a href="https://behance.net/SEU_USUARIO">
-  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=behance&logoColor=1769FF" height="32"/>
+&nbsp;&nbsp;
+<a href="https://seusite.com">
+  <img src="./public/svg/buttons/portfolio.svg" alt="Portfolio"/>
 </a>
-&nbsp;
-<a href="mailto:joaopedrolimaprofi@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" height="32"/>
+&nbsp;&nbsp;
+<a href="mailto:seuemail@gmail.com">
+  <img src="./public/svg/buttons/gmail.svg" alt="Gmail"/>
+</a>
+
+<br/>
+
+<a href="https://x.com/SEU_USUARIO">
+  <img src="./public/svg/buttons/twitter.svg" alt="X / Twitter"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://tiktok.com/@SEU_USUARIO">
+  <img src="./public/svg/buttons/tiktok.svg" alt="TikTok />
+</a>
+&nbsp;&nbsp;
+<a href="https://discord.com/users/SEU_ID">
+  <img src="./public/svg/buttons/discord.svg" alt="Discord"/>
 </a>
 
 </div>
