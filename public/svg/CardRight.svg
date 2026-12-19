@@ -1,0 +1,26 @@
+<svg width="275" height="200" viewBox="0 0 275 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="topGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="botGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  
+  
+  <rect width="275" height="94" rx="16" fill="#0D1117" />
+  <rect width="275" height="94" rx="16" fill="url(#topGrad)" />
+  <rect x="0.5" y="0.5" width="274" height="93" rx="15.5" stroke="#30363D" />
+  <text x="137.5" y="45" text-anchor="middle" font-size="24">🛡️</text>
+  <text x="137.5" y="72" text-anchor="middle" fill="#8B949E" font-family="monospace" font-size="11" letter-spacing="2">LEARNING INFOSEC</text>
+
+  
+  <rect y="106" width="275" height="94" rx="16" fill="#0D1117" />
+  <rect y="106" width="275" height="94" rx="16" fill="url(#botGrad)" />
+  <rect x="0.5" y="106.5" width="274" height="93" rx="15.5" stroke="#30363D" />
+  <text x="137.5" y="151" text-anchor="middle" font-size="24">✨</text>
+  <text x="137.5" y="178" text-anchor="middle" fill="#8B949E" font-family="monospace" font-size="11" letter-spacing="2">CRAFT MATTERS</text>
+</svg>
