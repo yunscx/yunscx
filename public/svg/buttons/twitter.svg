@@ -1,1 +1,33 @@
 
+<svg width="142" height="38" viewBox="0 0 142 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="soft-glow-x" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="1" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="bg-x" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#181C22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="139" height="35" rx="17.5" fill="url(#bg-x)" stroke="#30363D" stroke-opacity="0.6" stroke-width="1" />
+
+  
+  <rect x="1.5" y="1.5" width="139" height="35" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.1" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86" filter="url(#soft-glow-x)">
+    <animate attributeName="stroke-dashoffset" from="100" to="0" dur="4.5s" begin="0.5s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <rect x="1.5" y="1.5" width="139" height="35" rx="17.5" fill="none" stroke="#8B949E" stroke-opacity="0.5" stroke-width="1.1" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86" filter="url(#soft-glow-x)">
+    <animate attributeName="stroke-dashoffset" from="50" to="-50" dur="4.5s" begin="0.5s" repeatCount="indefinite" />
+  </rect>
+
+  <g transform="translate(18, 10) scale(0.75)">
+    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="#FFFFFF" />
+  </g>
+  <text x="44" y="23.5" fill="#F0F6FC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">X / Twitter</text>
+</svg>
