@@ -1,0 +1,46 @@
+<svg width="136" height="38" viewBox="0 0 136 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="soft-glow-site" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="1" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="bg-site" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13222B" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <linearGradient id="globe-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="133" height="35" rx="17.5" fill="url(#bg-site)" stroke="#233D4D" stroke-opacity="0.6" stroke-width="1" />
+
+  
+  <rect x="1.5" y="1.5" width="133" height="35" rx="17.5" fill="none" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.1" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86" filter="url(#soft-glow-site)">
+    <animate attributeName="stroke-dashoffset" from="100" to="0" dur="4.5s" begin="0.8s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <rect x="1.5" y="1.5" width="133" height="35" rx="17.5" fill="none" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.1" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86" filter="url(#soft-glow-site)">
+    <animate attributeName="stroke-dashoffset" from="50" to="-50" dur="4.5s" begin="0.8s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <g transform="translate(17, 9) scale(0.84)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+    <circle cx="12" cy="12" r="9.5" fill="#38BDF8" fill-opacity="0.12" stroke="url(#globe-grad)" stroke-width="1.6" />
+    
+    <line x1="12" y1="2.5" x2="12" y2="21.5" stroke="#7DD3FC" stroke-width="1" stroke-opacity="0.6" />
+    <ellipse cx="12" cy="12" rx="4.5" ry="9.5" stroke="url(#globe-grad)" stroke-width="1.2" />
+    
+    <line x1="2.5" y1="12" x2="21.5" y2="12" stroke="url(#globe-grad)" stroke-width="1.2" />
+    <path d="M4 7.5C6.2 8.7 9 9.4 12 9.4C15 9.4 17.8 8.7 20 7.5" stroke="#7DD3FC" stroke-width="1" stroke-opacity="0.75" />
+    <path d="M4 16.5C6.2 15.3 9 14.6 12 14.6C15 14.6 17.8 15.3 20 16.5" stroke="#7DD3FC" stroke-width="1" stroke-opacity="0.75" />
+  </g>
+
+  <text x="46" y="23.5" fill="#F0F6FC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Portfolio</text>
+</svg>
