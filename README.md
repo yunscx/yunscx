@@ -2,7 +2,7 @@
   
 <img src="./public/svg/banner.svg" width="100%" alt="Main Banner"/>
 
-<br/>
+<br/><br/>
 
 <table>
   <tr>
