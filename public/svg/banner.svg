@@ -1,34 +1,82 @@
 <svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="g1" cx="20%" cy="80%" r="60%">
-      <stop offset="0%" stop-color="#1E4D3B" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="g2" cx="85%" cy="20%" r="60%">
-      <stop offset="0%" stop-color="#3B2163" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
-    </radialGradient>
+    
+    <filter id="mesh-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="52" />
+    </filter>
+
+    
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.035" />
+      </feComponentTransfer>
+    </filter>
+
+    <clipPath id="banner-clip">
+      <rect width="850" height="220" rx="16" />
+    </clipPath>
   </defs>
-  <rect width="850" height="220" rx="16" fill="#0D1117" />
-  <rect width="850" height="220" rx="16" fill="url(#g1)" />
-  <rect width="850" height="220" rx="16" fill="url(#g2)" />
-  <rect x="0.5" y="0.5" width="849" height="219" rx="15.5" stroke="#30363D" />
+
+  <g clip-path="url(#banner-clip)">
+    
+    <rect width="850" height="220" rx="16" fill="#0D1117" />
+
+    
+    <g filter="url(#mesh-blur)">
+      
+      <circle cx="170" cy="180" r="145" fill="#10B981" fill-opacity="0.32">
+        <animate attributeName="cx" values="170;260;170" dur="14s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="180;140;180" dur="11s" repeatCount="indefinite" />
+      </circle>
+
+      
+      <circle cx="670" cy="50" r="155" fill="#8B5CF6" fill-opacity="0.28">
+        <animate attributeName="cx" values="670;580;670" dur="16s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="50;95;50" dur="12s" repeatCount="indefinite" />
+      </circle>
+
+      
+      <circle cx="520" cy="195" r="130" fill="#EC4899" fill-opacity="0.14">
+        <animate attributeName="cx" values="520;430;520" dur="18s" repeatCount="indefinite" />
+        <animate attributeName="r" values="130;155;130" dur="10s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    
+    <g transform="translate(425, 110)" stroke="#FFFFFF" stroke-opacity="0.06" fill="none">
+      <circle r="110" stroke-width="1" />
+      <circle r="165" stroke-width="1" stroke-dasharray="14 10">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite" />
+      </circle>
+      <circle r="220" stroke-width="1" stroke-dasharray="6 14">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="80s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    
+    <rect width="850" height="220" filter="url(#noise)" />
+  </g>
+
   
+  <rect x="0.5" y="0.5" width="849" height="219" rx="15.5" stroke="#30363D" stroke-opacity="0.8" />
+
   
   <text x="50%" y="95" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">yunscx</text>
-  
+
   
   <text x="50%" y="130" text-anchor="middle" fill="#8B949E" font-family="monospace" font-size="13" letter-spacing="4">DESIGN · CODE · SECURITY</text>
-  
+
   
   <g transform="translate(230, 155)">
-    <rect x="0" y="0" width="110" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#30363D" />
+    <rect x="0" y="0" width="110" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12" />
     <text x="55" y="17" text-anchor="middle" fill="#C9D1D9" font-family="system-ui, sans-serif" font-size="12">ui/ux design</text>
-    
-    <rect x="125" y="0" width="115" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#30363D" />
+
+    <rect x="125" y="0" width="115" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12" />
     <text x="182.5" y="17" text-anchor="middle" fill="#C9D1D9" font-family="system-ui, sans-serif" font-size="12">web dev</text>
-    
-    <rect x="255" y="0" width="135" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#30363D" />
+
+    <rect x="255" y="0" width="135" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12" />
     <text x="322.5" y="17" text-anchor="middle" fill="#C9D1D9" font-family="system-ui, sans-serif" font-size="12">cybersecurity</text>
   </g>
 </svg>
