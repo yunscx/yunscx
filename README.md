@@ -1,23 +1,23 @@
 <div align="center">
   
-<img src="./assets/banner.svg" width="100%" alt="Main Banner"/>
+<img src="./public/svg/banner.svg" width="100%" alt="Main Banner"/>
 
 <br/>
 
 <table>
   <tr>
     <td width="67%" style="border: none; padding: 0;">
-      <img src="./assets/about.svg" width="100%" alt="About Me"/>
+      <img src="./public/svg/about.svg" width="100%" alt="About Me"/>
     </td>
     <td width="33%" style="border: none; padding: 0;">
-      <img src="./assets/cards-right.svg" width="100%" alt="Current Focus"/>
+      <img src="./public/svg/CardRight.svg" width="100%" alt="Current Focus"/>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack"/>
+<img src="./public/svg/Stack.svg" width="100%" alt="Stack"/>
 
 <br/><br/>
 
