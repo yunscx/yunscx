@@ -1,0 +1,34 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="20%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#1E4D3B" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="g2" cx="85%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#3B2163" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="850" height="220" rx="16" fill="#0D1117" />
+  <rect width="850" height="220" rx="16" fill="url(#g1)" />
+  <rect width="850" height="220" rx="16" fill="url(#g2)" />
+  <rect x="0.5" y="0.5" width="849" height="219" rx="15.5" stroke="#30363D" />
+  
+  
+  <text x="50%" y="95" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">yunscx</text>
+  
+  
+  <text x="50%" y="130" text-anchor="middle" fill="#8B949E" font-family="monospace" font-size="13" letter-spacing="4">DESIGN · CODE · SECURITY</text>
+  
+  
+  <g transform="translate(230, 155)">
+    <rect x="0" y="0" width="110" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#30363D" />
+    <text x="55" y="17" text-anchor="middle" fill="#C9D1D9" font-family="system-ui, sans-serif" font-size="12">ui/ux design</text>
+    
+    <rect x="125" y="0" width="115" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#30363D" />
+    <text x="182.5" y="17" text-anchor="middle" fill="#C9D1D9" font-family="system-ui, sans-serif" font-size="12">web dev</text>
+    
+    <rect x="255" y="0" width="135" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.06" stroke="#30363D" />
+    <text x="322.5" y="17" text-anchor="middle" fill="#C9D1D9" font-family="system-ui, sans-serif" font-size="12">cybersecurity</text>
+  </g>
+</svg>
